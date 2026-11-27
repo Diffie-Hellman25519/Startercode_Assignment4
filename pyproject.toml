@@ -34,7 +34,7 @@ test = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Ssehra1/Startercode_Assignment4"
+Repository = "https://github.com/Diffie-Hellman25519/Startercode_Assignment4"
 
 [project.scripts]
 movie-booking = "movie_booking.cli:main"
