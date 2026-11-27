@@ -42,13 +42,6 @@ def the_booking_fails_with_message(driver, message):
     )
 
 
-@then(parsers.parse("{seats:d} seat remains available"))
-def seats_remaining_singular(driver, seats):
-    assert driver.available_seats == seats, (
-        f"expected {seats} seat(s) available, found {driver.available_seats}"
-    )
-
-
 @then(parsers.parse("{seats:d} seats remain available"))
 def seats_remaining_plural(driver, seats):
     assert driver.available_seats == seats, (
