@@ -9,7 +9,7 @@ Feature: Movie ticket booking
   Rule 5: A sold-out movie cannot accept additional bookings.
 
   Scenario: Successful booking reduces available seats
-    Given a movie "The Batman" with 20 available seats
+    Given a movie "Superbad" with 20 available seats
     And a customer aged 25
     When the customer books 2 tickets
     Then the booking is successful
@@ -37,35 +37,35 @@ Feature: Movie ticket booking
     And 19 seats remain available
 
   Scenario: A customer younger than 13 cannot book
-    Given a movie "The Batman" with 20 available seats
+    Given a movie "Superbad" with 20 available seats
     And a customer aged 12
     When the customer books 2 tickets
     Then the booking fails with the message "Customer does not meet age requirement"
     And 20 seats remain available
 
   Scenario: A booking of zero tickets is rejected
-    Given a movie "The Batman" with 20 available seats
+    Given a movie "Superbad" with 20 available seats
     And a customer aged 25
     When the customer books 0 tickets
     Then the booking fails with the message "Invalid ticket quantity"
     And 20 seats remain available
 
   Scenario: A booking of a negative ticket quantity is rejected
-    Given a movie "The Batman" with 20 available seats
+    Given a movie "Superbad" with 20 available seats
     And a customer aged 25
     When the customer books -3 tickets
     Then the booking fails with the message "Invalid ticket quantity"
     And 20 seats remain available
 
   Scenario: A booking larger than the available seats is rejected
-    Given a movie "The Batman" with 20 available seats
+    Given a movie "Superbad" with 20 available seats
     And a customer aged 25
     When the customer books 30 tickets
     Then the booking fails with the message "Not enough seats available"
     And 20 seats remain available
 
   Scenario: A sold-out movie rejects further bookings
-    Given a movie "The Batman" with 0 available seats
+    Given a movie "Superbad" with 0 available seats
     And a customer aged 25
     When the customer books 2 tickets
     Then the booking fails with the message "Movie sold out"

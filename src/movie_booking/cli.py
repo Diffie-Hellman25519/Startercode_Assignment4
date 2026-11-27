@@ -12,9 +12,9 @@ def build_parser():
         prog="movie-booking",
         description="Book movie tickets from the command line.",
     )
-    parser.add_argument("--movie", default="The Batman", help="movie title")
+    parser.add_argument("--movie", default="Superbad", help="movie title")
     parser.add_argument("--seats", type=int, default=20, help="seats on offer")
-    parser.add_argument("--name", default="John", help="customer name")
+    parser.add_argument("--name", default="John Oldenough", help="customer name")
     parser.add_argument("--age", type=int, default=25, help="customer age")
     parser.add_argument("--tickets", type=int, default=2, help="tickets to book")
     return parser
